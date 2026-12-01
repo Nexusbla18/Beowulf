@@ -1,4 +1,4 @@
-![Beowulf Banner](https://i.postimg.cc/tgypqz24/Beowulf-banner.jpg)
+![Beowulf Banner](https://raw.githubusercontent.com/Nexusbla18/Beowulf/refs/heads/main/Beowulf_banner.png)
 
 Beowulf ist eine von Grund auf neu erstellte Modliste für High-End PCs mit Fokus auf grafischer Aufwertung, Immersion und etwas Gameplay-Verbesserungen. Mein Ziel war es, ein lore-freundliches Vanilla+ Erlebnis zu schaffen, das optisch einem Next-Gen Spiel nahe kommt und den "Geist von Skyrim" zu erhalten.
 Daher wurden keine neue Gebiete und (riesige) Quests hinzugefügt. Auch Waffen und Rüstungen wurden nur hinzugefügt, wenn diese in das Look&Feel des Spiels passen.

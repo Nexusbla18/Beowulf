@@ -24,7 +24,7 @@ Daher wurden keine neue Gebiete und (riesige) Quests hinzugefügt. Auch Waffen u
 
 - **Deutsches** Skyrim SE **1.6.1170** auf Steam﻿. Keine Unterstützung für VR, XBOX oder GOG!
 - Nexus PREMIUM Account (DRINGEND EMPFOHLEN, wenn du nicht ~1600 Mods manuell installieren willst)
-- **~290 GB** freier (M.2) **SSD** Speicherplatz: 170 GB Download Ordner + 120 GB Modliste
+- **~350 GB** freier (M.2) **SSD** Speicherplatz: 170 GB Download Ordner + 120 GB Modliste
 
 
 ## Vorbereitungen
@@ -36,9 +36,9 @@ Bevor die Modliste installiert werden kann, müssen folgende Schritte durchgefü
 3. Stelle sicher, dass du eine neue Installation von Skyrim Version 1.6.1170 auf Steam hast.
 Skyrim muss komplett frisch installiert werden! Auch der Skyrim Special Edition Order in \Documents\My Games muss gelöscht werden!
 Außerdem darf Skyrim NICHT in "_Programme_" oder in Windows-Standardordnern wie "_Desktop_" oder "_Downloads_" installiert werden. Am besten ist es, wenn du eine andere Partition nutzt.
-4. Nach der Neuinstallation Skyrim einmal starten und _Creations_ Menü aufrufen und die vier SE Creations herunterladen: [Fishing](https://creations.bethesda.net/de/skyrim/details/5615/Fishing)﻿, [Survival Mode](https://creations.bethesda.net/de/skyrim/details/5618/Survival_Mode)﻿, [Saints & Seducers](https://creations.bethesda.net/de/skyrim/details/5619/Saints___Seducers)﻿, [Rare Curios](https://creations.bethesda.net/de/skyrim/details/5617/Rare_Curios)﻿. Dann Skyrim wieder beenden.
-5. [Skyrim Special Edition: Creation Kit](https://store.steampowered.com/app/1946180/Skyrim_Special_Edition_Creation_Kit/)﻿﻿ auf Steam herunterladen
-6. (optional) ﻿Deaktiviere die [Auto-Update Funktion](https://www.youtube.com/watch?v=GyOFgSwWd7I)
+4. Jetzt das Spiel starten. Im Anniversary Popup "Herunterladen" auswählen, um alle **kostenlosen** Creation-Club Contents herunterzuladen.
+5. Mit [Skyrim 1.7.104 to 1.6.1170 Downgrade Patcher](https://www.nexusmods.com/skyrimspecialedition/mods/169962) downgraden.
+Stelle sicher, dass du den aktuellen Grafikkartentreiber installiert hast
 
 ### Auslagerungsdatei vergrößern
 
@@ -122,7 +122,7 @@ Es war (und ist) daher eine Menge Arbeit, Übersetzungen anzufertigen, Patches z
 
 Wenn ihr mich unterstützen wollt, freue ich mich über eine jede noch so kleine Spende:
 
-<a href='https://ko-fi.com/X8X8P2AUR' target='_blank'><img height='35' style='border:0px;height:46px;' src='https://az743702.vo.msecnd.net/cdn/kofi3.png?v=0' border='0' alt='Buy Me a Coffee' />
+<a href='https://ko-fi.com/X8X8P2AUR' target='_blank'><img height='35' style='border:0px;height:46px;' src='https://storage.ko-fi.com/cdn/kofi1.png' border='0' alt='Buy Me a Coffee' />
 
 Natürlich freue ich mich auch über ein einfaches Dankeschön, konstruktives Feedback, oder ein paar Screenshots/Videos aus der Modliste :)
 

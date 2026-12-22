@@ -19,24 +19,24 @@
     ],
     "nsfw": false,
     "image_contains_title": true,
-    "force_down": true,
+    "force_down": false,
     "links": {
       "$type": "Links, Wabbajack.Lib",
-      "image": "https://raw.githubusercontent.com/Nexusbla18/Beowulf/main/Beowulf_flag.jpg",
+      "image": "https://raw.githubusercontent.com/Nexusbla18/Beowulf/main/Wabbajack.png",
       "readme": "https://www.nexusmods.com/skyrimspecialedition/mods/112952",
-      "download": "https://authored-files.wabbajack.org/Beowulf.wabbajack_78177008-6ebc-42e3-a3a1-bf043a5bee4c",
+      "download": "https://authored-files.wabbajack.org/Beowulf.wabbajack_70ad680a-2f50-43f9-8a69-ba8eb88167f5",
       "machineURL": "beowulf",
       "discordURL": "None"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash":"f3Q2fgKI0b0=",
-      "Size":503108872,
-      "NumberOfArchives":2282,
-      "SizeOfArchives":204725942335,
-      "NumberOfInstalledFiles":141642,
-      "SizeOfInstalledFiles":157844652690
+      "Hash":"3LdO/bm9Ek4=",
+      "Size":795783073,
+      "NumberOfArchives":2476,
+      "SizeOfArchives":217275675674,
+      "NumberOfInstalledFiles":221637,
+      "SizeOfInstalledFiles":297994766178
     },
-    "version": "2.1.0"
+    "version": "3.0"
   }
 ]

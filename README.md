@@ -24,7 +24,7 @@ Daher wurden keine neue Gebiete und (riesige) Quests hinzugefügt. Auch Waffen u
 
 - **Deutsches** Skyrim SE **1.6.1170** auf Steam﻿. Keine Unterstützung für VR, XBOX oder GOG!
 - Nexus PREMIUM Account (DRINGEND EMPFOHLEN, wenn du nicht ~1600 Mods manuell installieren willst)
-- **~350 GB** freier (M.2) **SSD** Speicherplatz: 170 GB Download Ordner + 120 GB Modliste
+- **~445 GB** freier (M.2) **SSD** Speicherplatz: 170 GB Download Ordner + 120 GB Modliste
 
 
 ## Vorbereitungen

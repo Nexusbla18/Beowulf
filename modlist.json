@@ -24,18 +24,18 @@
       "$type": "Links, Wabbajack.Lib",
       "image": "https://raw.githubusercontent.com/Nexusbla18/Beowulf/main/Wabbajack.png",
       "readme": "https://www.nexusmods.com/skyrimspecialedition/mods/112952",
-      "download": "https://authored-files.wabbajack.org/Beowulf.wabbajack_70ad680a-2f50-43f9-8a69-ba8eb88167f5",
+      "download": "https://authored-files.wabbajack.org/Beowulf.wabbajack_197ec150-3220-49b0-9386-a50cc1148217",
       "machineURL": "beowulf",
       "discordURL": "None"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash":"3LdO/bm9Ek4=",
-      "Size":795783073,
+      "Hash":"RoSmT56YBH0=",
+      "Size":796113768,
       "NumberOfArchives":2476,
-      "SizeOfArchives":217275675674,
-      "NumberOfInstalledFiles":221637,
-      "SizeOfInstalledFiles":297994766178
+      "SizeOfArchives":217278042609,
+      "NumberOfInstalledFiles":221706,
+      "SizeOfInstalledFiles":297997950646
     },
     "version": "3.0"
   }
